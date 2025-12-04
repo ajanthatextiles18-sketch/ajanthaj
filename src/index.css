@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-pink: #F9DDE2;
+  --primary-dark: #1a1a1a;
+  --accent-gold: #D4AF37;
+  --accent-maroon: #8B3A3A;
+  --text-gray: #4a4a4a;
+}
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+body {
+  color: var(--text-gray);
+  background-color: #fff;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-up {
+  animation: slideInUp 0.6s ease-out;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3s ease-in-out infinite;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.6s ease-out;
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-white border-2 rounded-full font-semibold transition-all duration-300 hover:text-white hover:shadow-lg;
+  color: #8B3A3A;
+  border-color: #8B3A3A;
+}
+
+.btn-primary:hover {
+  background-color: #8B3A3A;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 text-white rounded-full font-semibold transition-all duration-300 hover:shadow-lg;
+  background-color: #8B3A3A;
+}
+
+.btn-secondary:hover {
+  background-color: #4a4a4a;
+}
+
+.btn-outline {
+  @apply px-6 py-3 border-2 rounded-full font-semibold transition-all duration-300 hover:text-white;
+  border-color: #8B3A3A;
+  color: #8B3A3A;
+}
+
+.btn-outline:hover {
+  background-color: #8B3A3A;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--accent-maroon) 0%, var(--accent-gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-hover {
+  transition: all 0.3s ease-out;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(139, 58, 58, 0.1);
+}
+
+.section-spacing {
+  @apply py-16 md:py-20 lg:py-24;
+}
